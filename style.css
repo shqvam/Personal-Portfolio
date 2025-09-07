@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Poppins',sans-serif;
+}
+
+.header { 
+    background: black;
+    padding: 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    font-family:'Poppins' , sans-serif;
+    padding: 10px;
+    border: 3px solid #3acadd;
+    border-radius: 8px;
+}
+
+.nav-link {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    font-size: 18px;
+}
+
+.nav-link a {
+text-decoration: none;
+color: white;
+font-weight: bold;
+padding: 8px 15px;
+}
+
+.about, .skill {
+    padding: 50px;
+    text-align: center;
+    background: #f4f4f4;
+}
+.about h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+#about p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+
+#skill p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+.skill h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: 'Poppins' , sans-serif;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background: black;
+    border-radius: 8px;   
+}
+
+.card {
+    background: #3acadd;
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    font-size: 25px;
+    position: relative;
+}
+
